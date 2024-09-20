@@ -5,6 +5,7 @@ If your on nvidia please use the nvidia driver that is provided by your distro
 If on wayland desktop, please use the latest nvidia driver like 555 or 560 or newer
 
 **AMD**
+
 On amd you have the amdgpu driver in the linux kernel and RADV in MESA which is the userspace driver, please use atleast kernel 6.10.9 or higher and mesa 24.1 or higher
 
 The reason for kernel 6.10.9 is because of a recent regression that caused the finals to have a decent amount of frame spikes under a amd gpu
@@ -20,6 +21,7 @@ sudo add-apt-repository ppa:kisak/kisak-mesa
 sudo apt update
 
 **INTEL**
+
 Intel, use the latest kernel and mesa aswell, intel uses the i915 driver right now in the kernel and ANV in mesa is currently reworking their driver in the kernel called the Intel-XE driver and are improving ANV in mesa for gaming, i dont own a intel gpu so its hard for me to test if the finals works properly or not
 
 **PROTON**
