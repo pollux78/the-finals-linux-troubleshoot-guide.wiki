@@ -2,7 +2,7 @@
 
 If your on nvidia please use the nvidia driver that is provided by your distro
 
-If on wayland desktop, please use the latest nvidia driver like 555 or 560 or newer
+If your on a wayland desktop like kde plasma or gnome, please use the latest nvidia driver like 555 or 560 or newer
 
 **AMD**
 
