@@ -1,4 +1,4 @@
-1. **NVIDIA**
+**NVIDIA**
 
 If your on nvidia please use the nvidia driver that is provided by your distro
 
