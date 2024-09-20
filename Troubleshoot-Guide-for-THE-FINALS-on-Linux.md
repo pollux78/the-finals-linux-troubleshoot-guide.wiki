@@ -1,4 +1,4 @@
-**NVIDIA**
+1. **NVIDIA**
 
 If your on nvidia please use the nvidia driver that is provided by your distro
 
@@ -17,8 +17,9 @@ https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa
 
 **STEPS FOR INSTALLING KISAK MESA**
 
-sudo add-apt-repository ppa:kisak/kisak-mesa
-sudo apt update
+`sudo add-apt-repository ppa:kisak/kisak-mesa`
+
+`sudo apt update`
 
 **INTEL**
 
@@ -81,11 +82,11 @@ Use experimental and should be good to go
 
 If you get any EAC problems please try clearing the prefix first then if you get the same issue use this launch command for the finals
 
-PROTON_USE_EAC_LINUX=1 %command%
+`PROTON_USE_EAC_LINUX=1 %command%`
 
 You can also add other environment variables behind %command% like mangohud or gamemoderun, make sure these tools are installed on your distro if you want to use them, it would look like this
 
-PROTON_USE_EAC_LINUX=1 mangohud gamemoderun %command%
+`PROTON_USE_EAC_LINUX=1 mangohud gamemoderun %command%`
 
 ![image](https://github.com/user-attachments/assets/fe7447fb-1840-4889-a2f2-34ededeaebc0)
 
@@ -93,7 +94,7 @@ PROTON_USE_EAC_LINUX=1 mangohud gamemoderun %command%
 
 Please go to the proton github THE FINALS issue page and report your problem
 
-You can also do PROTON_LOG=1 %command% as your launch command for the finals to get a log of the game which you can then upload to your github comment explaining the problem you are having
+You can also do `PROTON_LOG=1 %command%` as your launch command for the finals to get a log of the game which you can then upload to your github comment explaining the problem you are having
 
 https://github.com/ValveSoftware/Proton/issues/7317
 
