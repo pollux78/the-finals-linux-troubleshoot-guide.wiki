@@ -55,7 +55,9 @@ https://flathub.org/apps/com.vysp3r.ProtonPlus
 
 https://flathub.org/apps/net.davidotek.pupgui2
 
-If the game for some reason stops working please clear your wine preifx, your wine prefix is the fake windows directory that proton uses, so when you clear it, the components it uses will be removed requiring the game to redo the setup instructions/recreate that wine prefix so its a clean prefix to use, **this may reset the in game settings so please check what you were using before hand!**
+If the game for some reason stops working please clear your wine preifx, your wine prefix is the fake windows directory that proton uses, so when you clear it, the components it uses will be removed requiring the game to redo the setup instructions/recreate that wine prefix so its a clean prefix to use
+
+**THIS MAY RESET YOUR IN-GAME SETTINGS SO PLEASE REMEMBER WHAT YOU HAD BEFOREHAND!**
 
 **HOW TO CLEAR YOUR WINE PREFIX**
 
