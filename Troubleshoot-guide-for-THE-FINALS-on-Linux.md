@@ -15,7 +15,7 @@ https://www.phoronix.com/news/Linux-6.11-rc7-AMDGPU-Fix
 
 https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa
 
-**STEPS FOR INSTALL KISAK MESA**
+**STEPS FOR INSTALLING KISAK MESA**
 
 sudo add-apt-repository ppa:kisak/kisak-mesa
 sudo apt update
