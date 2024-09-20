@@ -29,6 +29,7 @@ Intel, use the latest kernel and mesa aswell, intel uses the i915 driver right n
 Please use proton experimental, experimental has all of the latest patches from valve for THE FINALS, you do not need bleeding edge unless the game breaks after a update
 
 **HOW TO USE EXPERIMENTAL(BLEEDING EDGE) IF THE GAME BREAKS AFTER A UPDATE**
+
 **WARNING THIS CAN OVERTIME DESTROY YOUR WINE PREFIX SO PLEASE USE WITH CAUTION**
 
 Find experimental in your steam library
