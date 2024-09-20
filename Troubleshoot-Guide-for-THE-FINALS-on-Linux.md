@@ -43,7 +43,6 @@ Proprieties on experimental and go to beta, select bleeding edge, latest unteste
 
 ![image](https://github.com/user-attachments/assets/80c1f38b-c055-49ec-9761-86761972a1b7)
 
-
 **YOU CAN ALSO USE PROTON-GE BUT IT ISN'T REQUIRED**
 
 proton-ge uses experimental(bleeding edge) and gets updated every couple of weeks with its own patches included like video codecs and specific fixes that valve can not do because of licenses or other issues 
@@ -68,11 +67,9 @@ Go to your steamlibrary and right click on the finals, properties, updates, and 
 
 ![image](https://github.com/user-attachments/assets/8456b6a2-4005-451a-811e-426db77b9694)
 
-
 Then go to the steamlibrary where you have the finals installed and go to compatdata, find the folder that has the same appid as THE FINALS
 
 ![image](https://github.com/user-attachments/assets/776e90f7-53b8-4ba9-be16-b6a2fa9c5a2a)
-
 
 Delete that prefix and verify the game in steam
 
@@ -89,6 +86,10 @@ You can also add other environment variables behind %command% like mangohud or g
 `PROTON_USE_EAC_LINUX=1 mangohud gamemoderun %command%`
 
 ![image](https://github.com/user-attachments/assets/fe7447fb-1840-4889-a2f2-34ededeaebc0)
+
+**IF YOU HAVE A MEMORY LEAK**
+
+If you are getting a memory leak in the finals after a while like 3 hours or so, please try flatpak steam, this has seemed to have solved the issue for me but this leak may still be present if your on a arch based system it seems
 
 **IF YOU HAVE FURTHER PROBLEMS **
 
