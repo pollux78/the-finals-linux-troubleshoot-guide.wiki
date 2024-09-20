@@ -65,7 +65,13 @@ Each game has its own prefix that steam will create under /steamlibrary/compatda
 
 Go to your steamlibrary and right click on the finals, properties, updates, and find the APPID for THE FINALS
 
+![image](https://github.com/user-attachments/assets/8456b6a2-4005-451a-811e-426db77b9694)
+
+
 Then go to the steamlibrary where you have the finals installed and go to compatdata, find the folder that has the same appid as THE FINALS
+
+![image](https://github.com/user-attachments/assets/776e90f7-53b8-4ba9-be16-b6a2fa9c5a2a)
+
 
 Delete that prefix and verify the game in steam
 
@@ -85,7 +91,7 @@ PROTON_USE_EAC_LINUX=1 mangohud gamemoderun %command%
 
 **IF YOU HAVE FURTHER PROBLEMS **
 
-Please go to the proton github the finals issue page and report your problem
+Please go to the proton github THE FINALS issue page and report your problem
 
 You can also do PROTON_LOG=1 %command% as your launch command for the finals to get a log of the game which you can then upload to your github comment explaining the problem you are having
 
